@@ -1,0 +1,175 @@
+{
+  "apps": [
+    {
+      "id": "sample-focus-board",
+      "name": "[Sample] FocusBoard",
+      "nameBn": "[নমুনা] ফোকাসবোর্ড",
+      "shortDescription": "Demonstration entry: minimalist daily goal tracker and task ring widget.",
+      "shortDescriptionBn": "নমুনা প্রদর্শনী: দৈনন্দিন কাজের লক্ষ্য ও প্রগ্রেস রিং ট্র্যাকার।",
+      "description": "This is a clearly marked sample demonstration entry showing how a published Android application appears in your distribution portal. Replace this entry in data/apps.json with your own app metadata and real GitHub Releases APK URL.",
+      "descriptionBn": "এটি একটি নমুনা প্রদর্শনী এন্ট্রি, যা দেখায় প্রকাশিত অ্যান্ড্রয়েড অ্যাপগুলো এই প্ল্যাটফর্মে কেমন দেখাবে। আপনার আসল অ্যাপ প্রকাশ করতে data/apps.json ফাইলে নিজের অ্যাপের তথ্য এবং GitHub Releases APK লিংক যুক্ত করুন।",
+      "icon": "assets/icons/sample-app.png",
+      "category": "Productivity",
+      "version": "1.2.0",
+      "packageName": "com.example.sample.focusboard",
+      "minimumAndroid": "Android 10 (API 29)",
+      "fileSize": "Pending APK upload",
+      "releaseDate": "2026-12-01",
+      "updatedDate": "2026-12-11",
+      "downloadUrl": "GITHUB_RELEASE_APK_URL",
+      "sha256": "",
+      "screenshots": [
+        "assets/screenshots/sample-screen-1.jpg",
+        "assets/screenshots/sample-screen-2.jpg"
+      ],
+      "features": [
+        "Offline-first daily focus rings and quick checklists",
+        "Material You dynamic theming in light and dark modes",
+        "Zero ads, zero trackers, and minimal permissions"
+      ],
+      "featuresBn": [
+        "সম্পূর্ণ অফলাইন দৈনিক ফোকাস রিং ও দ্রুত চেকলিস্ট",
+        "লাইট ও ডার্ক মোডে আধুনিক Material You থিম",
+        "বিজ্ঞাপন ও ট্র্যাকারমুক্ত, ন্যূনতম পারমিশন"
+      ],
+      "changelog": [
+        "Added dark mode dashboard layout refinements",
+        "Improved streak calculation accuracy",
+        "Reduced APK footprint"
+      ],
+      "changelogBn": [
+        "ডার্ক মোড ড্যাশবোর্ড লেআউট আরও উন্নত করা হয়েছে",
+        "স্ট্রিক হিসাবের নির্ভুলতা বাড়ানো হয়েছে",
+        "APK ফাইলের আকার কমানো হয়েছে"
+      ],
+      "versionHistory": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-11",
+          "notes": "Dark mode dashboard polish and streak accuracy improvements."
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-01",
+          "notes": "Initial demonstration release schema."
+        }
+      ],
+      "featured": true,
+      "isSample": true,
+      "status": "published"
+    },
+    {
+      "id": "sample-net-pulse",
+      "name": "[Sample] NetPulse Lite",
+      "nameBn": "[নমুনা] নেটপালস লাইট",
+      "shortDescription": "Demonstration entry: lightweight Wi-Fi latency monitor and DNS lookup utility.",
+      "shortDescriptionBn": "নমুনা প্রদর্শনী: হালকা Wi-Fi লেটেন্সি মনিটর ও DNS লুকআপ টুল।",
+      "description": "A clearly marked sample demonstration entry illustrating an experimental Utilities app card, version history, and screenshot gallery. Upload your real signed APK to GitHub Releases and paste its asset link into downloadUrl to activate direct downloads.",
+      "descriptionBn": "এটি ইউটিলিটিজ ক্যাটাগরির একটি নমুনা প্রদর্শনী এন্ট্রি। সরাসরি ডাউনলোড চালু করতে GitHub Releases-এ আপনার স্বাক্ষরিত APK আপলোড করে downloadUrl-এ লিংক যুক্ত করুন।",
+      "icon": "assets/icons/sample-app.png",
+      "category": "Utilities",
+      "version": "0.9.4",
+      "packageName": "com.example.sample.netpulse",
+      "minimumAndroid": "Android 9 (API 28)",
+      "fileSize": "Pending APK upload",
+      "releaseDate": "2026-11-20",
+      "updatedDate": "2026-12-09",
+      "downloadUrl": "GITHUB_RELEASE_APK_URL",
+      "sha256": "",
+      "screenshots": [
+        "assets/screenshots/sample-screen-2.jpg"
+      ],
+      "features": [
+        "Real-time Wi-Fi latency sparkline and packet loss view",
+        "Quick DNS lookup and traceroute helper",
+        "Clean Material 3 interface"
+      ],
+      "featuresBn": [
+        "রিয়েল-টাইম Wi-Fi লেটেন্সি স্পার্কলাইন ও প্যাকেট লস ভিউ",
+        "দ্রুত DNS লুকআপ ও নেটওয়ার্ক ডায়াগনস্টিকস",
+        "পরিচ্ছন্ন Material 3 ইন্টারফেস"
+      ],
+      "changelog": [
+        "Updated sparkline chart smoothing",
+        "Added DNS resolver latency badge"
+      ],
+      "changelogBn": [
+        "স্পার্কলাইন চার্ট আরও মসৃণ করা হয়েছে",
+        "DNS রিজলভার লেটেন্সি ব্যাজ যুক্ত হয়েছে"
+      ],
+      "versionHistory": [
+        {
+          "version": "0.9.4",
+          "date": "2026-12-09",
+          "notes": "Latency sparkline updates and DNS badge."
+        }
+      ],
+      "featured": true,
+      "isSample": true,
+      "status": "published"
+    },
+    {
+      "id": "sample-palette-lab",
+      "name": "[Sample] PaletteLab",
+      "nameBn": "[নমুনা] প্যালেটল্যাব",
+      "shortDescription": "Demonstration entry: experimental Material color token explorer for Android devs.",
+      "shortDescriptionBn": "নমুনা প্রদর্শনী: অ্যান্ড্রয়েড ডেভেলপারদের জন্য পরীক্ষামূলক কালার টোকেন এক্সপ্লোরার।",
+      "description": "A clearly marked sample demonstration entry in the Experimental category. Shows how non-featured published applications appear in Recently Updated and All Applications views.",
+      "descriptionBn": "এটি পরীক্ষামূলক ক্যাটাগরির একটি নমুনা প্রদর্শনী এন্ট্রি, যা সাধারণ প্রকাশিত অ্যাপ কার্ডের বিন্যাস প্রদর্শন করে।",
+      "icon": "assets/icons/sample-app.png",
+      "category": "Experimental",
+      "version": "0.4.0",
+      "packageName": "com.example.sample.palettelab",
+      "minimumAndroid": "Android 12 (API 31)",
+      "fileSize": "Pending APK upload",
+      "releaseDate": "2026-11-12",
+      "updatedDate": "2026-12-04",
+      "downloadUrl": "GITHUB_RELEASE_APK_URL",
+      "sha256": "",
+      "screenshots": [
+        "assets/screenshots/sample-screen-1.jpg"
+      ],
+      "features": [
+        "Live Material 3 tonal palette preview",
+        "Export Compose Color.kt snippets"
+      ],
+      "featuresBn": [
+        "লাইভ Material 3 টোনাল প্যালেট প্রিভিউ",
+        "Compose Color.kt কোড এক্সপোর্ট সুবিধা"
+      ],
+      "changelog": [
+        "Initial experimental prototype"
+      ],
+      "changelogBn": [
+        "প্রাথমিক পরীক্ষামূলক প্রোটোটাইপ"
+      ],
+      "versionHistory": [],
+      "featured": false,
+      "isSample": true,
+      "status": "published"
+    },
+    {
+      "id": "sample-internal-draft",
+      "name": "[Draft] Hidden Prototype",
+      "shortDescription": "Draft entry that must remain hidden from public pages.",
+      "description": "Demonstrates that draft entries in data/apps.json are automatically filtered out.",
+      "icon": "assets/icons/sample-app.png",
+      "category": "Experimental",
+      "version": "0.1.0",
+      "packageName": "com.example.sample.draft",
+      "minimumAndroid": "Android 10",
+      "fileSize": "",
+      "releaseDate": "2026-12-10",
+      "updatedDate": "2026-12-10",
+      "downloadUrl": "",
+      "sha256": "",
+      "screenshots": [],
+      "features": [],
+      "changelog": [],
+      "versionHistory": [],
+      "featured": false,
+      "isSample": true,
+      "status": "draft"
+    }
+  ]
+}

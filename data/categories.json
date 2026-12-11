@@ -1,0 +1,60 @@
+{
+  "categories": [
+    {
+      "id": "Productivity",
+      "name": "Productivity",
+      "nameBn": "উৎপাদনশীলতা",
+      "icon": "⚡",
+      "description": "Focus timers, quick notes, and workflow boosters.",
+      "descriptionBn": "ফোকাস টাইমার, দ্রুত নোট ও কাজের সহায়ক অ্যাপ।"
+    },
+    {
+      "id": "Personalization",
+      "name": "Personalization",
+      "nameBn": "পার্সোনালাইজেশন",
+      "icon": "🎨",
+      "description": "Material You palettes, wallpapers, and UI tweaks.",
+      "descriptionBn": "থিম প্যালেট, ওয়ালপেপার ও ইন্টারফেস কাস্টমাইজেশন।"
+    },
+    {
+      "id": "Utilities",
+      "name": "Utilities",
+      "nameBn": "ইউটিলিটিজ",
+      "icon": "🛠️",
+      "description": "Diagnostics, file helpers, and everyday tools.",
+      "descriptionBn": "নেটওয়ার্ক পরীক্ষা, ফাইল হেল্পার ও দৈনন্দিন টুলস।"
+    },
+    {
+      "id": "Education",
+      "name": "Education",
+      "nameBn": "শিক্ষা",
+      "icon": "📚",
+      "description": "Study companions, flashcards, and learning labs.",
+      "descriptionBn": "পড়াশোনার সহায়ক, ফ্ল্যাশকার্ড ও লার্নিং টুলস।"
+    },
+    {
+      "id": "Communication",
+      "name": "Communication",
+      "nameBn": "যোগাযোগ",
+      "icon": "💬",
+      "description": "Lightweight messaging and sharing utilities.",
+      "descriptionBn": "হালকা মেসেজিং ও দ্রুত ফাইল শেয়ারিং টুলস।"
+    },
+    {
+      "id": "Experimental",
+      "name": "Experimental",
+      "nameBn": "পরীক্ষামূলক",
+      "icon": "🧪",
+      "description": "Early prototypes and hardware exploration builds.",
+      "descriptionBn": "নতুন প্রোটোটাইপ ও হার্ডওয়্যার পরীক্ষামূলক বিল্ড।"
+    },
+    {
+      "id": "Other",
+      "name": "Other",
+      "nameBn": "অন্যান্য",
+      "icon": "📦",
+      "description": "Miscellaneous Android experiments.",
+      "descriptionBn": "বিবিধ অ্যান্ড্রয়েড প্রজেক্ট ও পরীক্ষা।"
+    }
+  ]
+}

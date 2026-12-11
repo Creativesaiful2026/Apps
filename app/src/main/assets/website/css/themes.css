@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Theme Variables — Light & Dark Modes (Enhanced UI Polish)
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Brand & Accent */
+  --accent-primary: #059669;
+  --accent-primary-hover: #047857;
+  --accent-primary-soft: rgba(5, 150, 105, 0.12);
+  --accent-secondary: #0284c7;
+  --accent-secondary-soft: rgba(2, 132, 199, 0.12);
+  --accent-warning: #d97706;
+  --accent-warning-soft: rgba(217, 119, 6, 0.14);
+  --accent-danger: #dc2626;
+  --accent-danger-soft: rgba(220, 38, 38, 0.12);
+
+  /* Surfaces */
+  --bg-page: #f6f8fb;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #ffffff;
+  --bg-surface-subtle: #edf2f7;
+  --bg-nav: rgba(246, 248, 251, 0.85);
+  --bg-hero: radial-gradient(circle at 12% 18%, rgba(16, 185, 129, 0.14), transparent 46%),
+             radial-gradient(circle at 88% 12%, rgba(2, 132, 199, 0.12), transparent 44%),
+             linear-gradient(160deg, #f0fdf4 0%, #f0f9ff 52%, #f6f8fb 100%);
+  --bg-code: #f1f5f9;
+
+  /* Text */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-on-accent: #ffffff;
+
+  /* Borders & Shadows */
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 12px 28px -8px rgba(15, 23, 42, 0.1), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 24px 48px -14px rgba(15, 23, 42, 0.16);
+  --focus-ring: 0 0 0 3px rgba(5, 150, 105, 0.35);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --accent-primary: #10b981;
+  --accent-primary-hover: #34d399;
+  --accent-primary-soft: rgba(16, 185, 129, 0.16);
+  --accent-secondary: #38bdf8;
+  --accent-secondary-soft: rgba(56, 189, 248, 0.14);
+  --accent-warning: #fbbf24;
+  --accent-warning-soft: rgba(251, 191, 36, 0.15);
+  --accent-danger: #f87171;
+  --accent-danger-soft: rgba(248, 113, 113, 0.15);
+
+  --bg-page: #070b14;
+  --bg-surface: #0f172a;
+  --bg-surface-elevated: #162238;
+  --bg-surface-subtle: #182338;
+  --bg-nav: rgba(7, 11, 20, 0.84);
+  --bg-hero: radial-gradient(circle at 12% 18%, rgba(16, 185, 129, 0.18), transparent 48%),
+             radial-gradient(circle at 86% 14%, rgba(56, 189, 248, 0.14), transparent 46%),
+             linear-gradient(160deg, #051d1a 0%, #091428 52%, #070b14 100%);
+  --bg-code: #0b1220;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-on-accent: #022c22;
+
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 16px 32px -10px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 28px 56px -14px rgba(0, 0, 0, 0.78);
+  --focus-ring: 0 0 0 3px rgba(16, 185, 129, 0.45);
+}
